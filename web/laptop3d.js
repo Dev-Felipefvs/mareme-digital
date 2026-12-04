@@ -7,7 +7,7 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 const stage = document.querySelector('.stage');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-const PROJECTS = ['kamylla', 'tania', 'paula', 'mikaelle', 'bruna', 'victor'];
+const PROJECTS = ['kamylla', 'paula', 'bruna', 'victor', 'elaine', 'atelie'];
 
 function webglOk() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } }
 
