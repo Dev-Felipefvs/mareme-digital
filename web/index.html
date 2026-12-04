@@ -718,24 +718,16 @@ src="https://www.facebook.com/tr?id=2210861756208545&ev=PageView&noscript=1"
     ['firmino','Firmino Imóveis','Mercado imobiliário',G+'site-firmino-imoveis/'],
     ['romulo','Rômulo Goes Imóveis','Mercado imobiliário',G+'site-romulo-goes-conceito/'],
     ['kamylla','Dra. Kamylla Holanda','Odontologia',G+'site-kamylla-holanda-dentista/'],
-    ['odontovida','Odontovida','Clínica odontológica',G+'site-odontovida-juliana-barbosa/'],
     ['tania','Tânia Gusmão','Arquitetura e interiores','https://taniagusmaoarquitetura.com.br/'],
     ['mikaelle','Dra. Mikaelle Vilela','Advocacia',G+'site-mikaelle-vilela-advogada/'],
     ['atelie','Do Lado de Cá Ateliê','Moda pintada à mão',G+'site-do-lado-de-ca-atelie/'],
-    ['juliana','Juliana Maria de Lima','Psicologia',G+'site-juliana-lima-psicologa/'],
-    ['thiago','Thiago Rocha','Mercado imobiliário',G+'site-thiago-rocha-corretor/'],
     ['victor','Dr. Victor Maiorano','Odontologia',G+'site-victor-maiorano-dentista/'],
-    ['harmony','Harmony Clínica e Saúde','Ultrassonografia',G+'site-harmony-clinica/'],
     ['elaine','Dra. Elaine Sobral Leite','Odontologia',G+'site-dra-elaine-sobral/'],
-    ['rosangela','Dra. Rosângela Santos','Odontologia estética',G+'site-rosangela-lentes-em-resina/'],
-    ['anailton','Anailton Simião','Arquitetura',G+'site-anailton-simiao-arquiteto/'],
-    ['rafael','Rafael Barros','Mercado imobiliário',G+'site-rafael-barros-imoveis/'],
-    ['vitta','Vitta OdontoClínic','Clínica odontológica',G+'site-vitta-odontoclinic/'],
     ['luiz','Luiz Ribeiro','Mercado imobiliário',G+'site-luiz-ribeiro-corretor/']
   ];
   var arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
   function card(p, dup){ return '<a class="item" href="'+p[3]+'" target="_blank" rel="noopener" draggable="false"'+(dup ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="Abrir o projeto conceito '+p[1]+' em nova aba"')+'><div style="position:relative;overflow:hidden"><img src="img/'+p[0]+'-d.jpg" width="1080" height="675" alt="'+(dup ? '' : 'Página inicial do projeto '+p[1])+'" loading="lazy" draggable="false"><span class="tag">Projeto conceito</span></div><div class="item__info"><div><b>'+p[1]+'</b><small>'+p[2]+'</small></div>'+arrow+'</div></a>'; }
-  var rowA = P.slice(0, 10), rowB = P.slice(10);
+  var rowA = P.slice(0, 6), rowB = P.slice(6);
   document.getElementById('trackA').innerHTML = rowA.map(function(p){ return card(p); }).join('') + rowA.map(function(p){ return card(p, 1); }).join('');
   document.getElementById('trackB').innerHTML = rowB.map(function(p){ return card(p); }).join('') + rowB.map(function(p){ return card(p, 1); }).join('');
 
@@ -779,7 +771,7 @@ src="https://www.facebook.com/tr?id=2210861756208545&ev=PageView&noscript=1"
   });
 
   /* ---------- notebook do hero: os sites aparecem na tela da foto (projeção em perspectiva) ---------- */
-  var scr = document.getElementById('screen'), L = ['kamylla','tania','odontovida','mikaelle','juliana','thiago'];
+  var scr = document.getElementById('screen'), L = ['kamylla','tania','paula','mikaelle','bruna','victor'];
   scr.innerHTML = L.map(function(s, i){ return '<img src="img/'+s+'-d.jpg" width="1080" height="675" alt=""'+(i ? ' loading="lazy"' : ' class="on"')+'>'; }).join('');
   (function(){
     /* cantos da tela na imagem img/notebook.png (746 x 580): sup. esq., sup. dir., inf. dir., inf. esq. */
@@ -897,7 +889,7 @@ src="https://www.facebook.com/tr?id=2210861756208545&ev=PageView&noscript=1"
   if (reduce) CHAT.forEach(function(m){ var b = document.createElement('div'); b.className = 'bub in' + (m[1] ? ' bub--in' : ''); b.textContent = m[0]; waBody.appendChild(b); });
 
   /* ---------- visual: telas ---------- */
-  var DV = ['odontovida','kamylla','juliana'], devL = document.getElementById('devL'), devP = document.getElementById('devP'), di = 0;
+  var DV = ['kamylla','victor','elaine'], devL = document.getElementById('devL'), devP = document.getElementById('devP'), di = 0;
   devL.innerHTML = DV.map(function(s, i){ return '<img src="img/'+s+'-d.jpg" alt="" loading="lazy"'+(i ? '' : ' class="on"')+'>'; }).join('');
   devP.innerHTML = DV.map(function(s, i){ return '<img src="img/'+s+'-m.jpg" alt="" loading="lazy"'+(i ? '' : ' class="on"')+'>'; }).join('');
   if (!reduce) setInterval(function(){ [devL, devP].forEach(function(c){ c.children[di].classList.remove('on'); }); di = (di + 1) % DV.length; [devL, devP].forEach(function(c){ c.children[di].classList.add('on'); }); }, 3000);
