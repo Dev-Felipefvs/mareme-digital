@@ -411,6 +411,32 @@ section{position:relative;scroll-margin-top:80px}
 .chat__foot{padding:0 12px 10px;font-size:12px;color:var(--dim);text-align:center}
 @media(max-width:520px){.chat{right:12px}.chat-btn span{display:none}.chat-btn{width:52px;padding:0;justify-content:center}.work .btn,.feat .btn{width:100%}.label{letter-spacing:.24em}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.pop{opacity:1;transform:none}.bub,.dots{opacity:1;transform:none}}
+
+/* visualizador do portfólio */
+.pv{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:clamp(0px,2vw,24px);border:0;background:transparent;color:var(--text);display:none;place-items:center}
+.pv[open]{display:grid}
+.pv::backdrop{background:rgb(3 5 9/.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pv__box{position:relative;width:min(1280px,100%);height:100%;display:flex;flex-direction:column;background:var(--panel);border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 40px 120px rgb(0 0 0/.6);animation:pvIn .45s var(--ease)}
+@keyframes pvIn{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.pv__bar{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line);background:var(--panel2)}
+.pv__dots{display:flex;gap:6px;flex:none}.pv__dots i{width:11px;height:11px;border-radius:50%;background:#2a303c}
+.pv__t{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.pv__t b{font:500 15px var(--head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv__t span{font-size:12.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv__seg{display:flex;padding:3px;border-radius:999px;background:rgb(255 255 255/.06);flex:none}
+.pv__seg button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:none;cursor:pointer;font-size:13.5px;color:var(--mute)}
+.pv__seg button[aria-pressed="true"]{background:var(--blue);color:#fff}
+.pv__a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;font-size:13.5px;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)}
+.pv__a:hover{box-shadow:inset 0 0 0 1px var(--blue2)}
+.pv__x{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:rgb(255 255 255/.07);cursor:pointer;display:grid;place-items:center}
+.pv__x:hover{background:rgb(255 255 255/.14)}
+.pv__stage{flex:1;position:relative;display:flex;justify-content:center;background:#05070c;overflow:hidden}
+.pv__stage iframe{width:100%;height:100%;border:0;background:#fff;transition:width .45s var(--ease)}
+.pv--m .pv__stage{padding:18px 0}
+.pv--m .pv__stage iframe{width:390px;max-width:100%;border-radius:22px;box-shadow:0 0 0 8px #151a24}
+.pv__load{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);font-size:14px;pointer-events:none;transition:opacity .3s}
+.pv__load.off{opacity:0}
+@media (max-width:720px){.pv{padding:0}.pv__box{border-radius:0}.pv__dots,.pv__seg{display:none}.pv__bar{padding:8px 8px 8px 14px}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -496,6 +522,18 @@ src="https://www.facebook.com/tr?id=2210861756208545&ev=PageView&noscript=1"
   </div>
   <div class="reel" data-dir="-1"><div class="track" id="trackA"></div></div>
   <div class="reel" data-dir="1"><div class="track" id="trackB"></div></div>
+<dialog class="pv" id="pv" aria-labelledby="pvT">
+  <div class="pv__box">
+    <div class="pv__bar">
+      <div class="pv__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pv__t"><b id="pvT">Projeto</b><span id="pvS"></span></div>
+      <div class="pv__seg" role="group" aria-label="Tamanho da tela"><button type="button" data-v="d" aria-pressed="true">Computador</button><button type="button" data-v="m" aria-pressed="false">Celular</button></div>
+      <a class="pv__a" id="pvA" href="#" target="_blank" rel="noopener">Abrir site ↗</a>
+      <button type="button" class="pv__x" id="pvX" aria-label="Fechar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="pv__stage"><div class="pv__load" id="pvL">Carregando o site…</div><iframe id="pvF" title="Visualização do projeto" loading="eager"></iframe></div>
+  </div>
+</dialog>
   <div class="wrap c">
     <p class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5"/></svg>Arraste para o lado e toque para abrir</p>
     <div class="cta" style="margin-top:28px"><a class="btn js-wa" data-msg="port" href="#" target="_blank" rel="noopener">Quero um site assim</a></div>
@@ -724,10 +762,28 @@ src="https://www.facebook.com/tr?id=2210861756208545&ev=PageView&noscript=1"
     ['luiz','Luiz Ribeiro','Mercado imobiliário',G+'site-luiz-ribeiro-corretor/']
   ];
   var arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
-  function card(p, dup){ return '<a class="item" href="'+p[3]+'" target="_blank" rel="noopener" draggable="false"'+(dup ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="Abrir o projeto conceito '+p[1]+' em nova aba"')+'><div style="position:relative;overflow:hidden"><img src="img/'+p[0]+'-d.jpg" width="1080" height="675" alt="'+(dup ? '' : 'Página inicial do projeto '+p[1])+'" loading="lazy" draggable="false"><span class="tag">Projeto conceito</span></div><div class="item__info"><div><b>'+p[1]+'</b><small>'+p[2]+'</small></div>'+arrow+'</div></a>'; }
+  function card(p, dup){ return '<a class="item" href="'+p[3]+'" target="_blank" rel="noopener" draggable="false" data-pv="'+p[0]+'"'+(dup ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="Ver o projeto conceito '+p[1]+'"')+'><div style="position:relative;overflow:hidden"><img src="img/'+p[0]+'-d.jpg" width="1080" height="675" alt="'+(dup ? '' : 'Página inicial do projeto '+p[1])+'" loading="lazy" draggable="false"><span class="tag">Projeto conceito</span></div><div class="item__info"><div><b>'+p[1]+'</b><small>'+p[2]+'</small></div>'+arrow+'</div></a>'; }
   var rowA = P.slice(0, 5), rowB = P.slice(5);
   document.getElementById('trackA').innerHTML = rowA.map(function(p){ return card(p); }).join('') + rowA.map(function(p){ return card(p, 1); }).join('');
   document.getElementById('trackB').innerHTML = rowB.map(function(p){ return card(p); }).join('') + rowB.map(function(p){ return card(p, 1); }).join('');
+
+  /* ---------- visualizador: abre o projeto dentro do site ---------- */
+  (function(){
+    var dlg = document.getElementById('pv'); if (!dlg || !dlg.showModal) return;
+    var F = document.getElementById('pvF'), T = document.getElementById('pvT'), S = document.getElementById('pvS'), A = document.getElementById('pvA'), Ld = document.getElementById('pvL');
+    var map = {}; P.forEach(function(p){ map[p[0]] = p; });
+    function view(v){ dlg.classList.toggle('pv--m', v === 'm'); dlg.querySelectorAll('.pv__seg button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.v === v); }); }
+    function open(p){ T.textContent = p[1]; S.textContent = p[2] + ' · projeto conceito'; A.href = p[3]; Ld.classList.remove('off'); F.src = p[3]; view('d'); dlg.showModal(); document.documentElement.style.overflow = 'hidden'; }
+    F.addEventListener('load', function(){ if (F.src && F.src !== 'about:blank') Ld.classList.add('off'); });
+    dlg.addEventListener('close', function(){ document.documentElement.style.overflow = ''; F.src = 'about:blank'; });
+    document.getElementById('pvX').addEventListener('click', function(){ dlg.close(); });
+    dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });
+    dlg.querySelectorAll('.pv__seg button').forEach(function(b){ b.addEventListener('click', function(){ view(b.dataset.v); }); });
+    document.querySelectorAll('.track').forEach(function(t){ t.addEventListener('click', function(e){
+      var a = e.target.closest('a[data-pv]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); open(map[a.dataset.pv]);
+    }); });
+  })();
 
   /* ---------- carrossel: anda sozinho, arrasta 1:1, solta com inércia projetada ---------- */
   document.querySelectorAll('.reel').forEach(function(reel){
