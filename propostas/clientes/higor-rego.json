@@ -1,0 +1,193 @@
+{
+  "cliente": {
+    "empresa": "Higor Rêgo Fisioterapia",
+    "nome_contato": "Higor",
+    "chamada": {
+      "para": "para o Higor Rêgo",
+      "de": "do Higor Rêgo",
+      "nome": "Higor Rêgo"
+    },
+    "slug": "higor-rego",
+    "segmento": "Fisioterapia em coluna e lesões esportivas",
+    "regiao": "Lagoa Nova, Natal/RN",
+    "publico": "Quem treina, quem se machucou no esporte, quem sente dor nas costas e quem quer corrigir a postura",
+    "servicos_prioritarios": [
+      "Coluna e lombar",
+      "Lesões esportivas",
+      "Joelho",
+      "Postura"
+    ],
+    "objetivo_comercial": "Ajudar o paciente a entender, de forma prática e organizada, quem é o Higor Rêgo e os serviços que ele presta, e levar até o agendamento da consulta.",
+    "objetivo_confirmado": true,
+    "site_atual_url": null,
+    "instagram_url": "https://www.instagram.com/higorregofisio/",
+    "logo_autorizado": null
+  },
+  "projeto": {
+    "previa_url": "https://dev-felipefvs.github.io/site-higor-rego-fisioterapia/",
+    "previa_publicada": true,
+    "previa_url_local": "http://localhost:5641/",
+    "capa": {
+      "desktop": "capa-desktop.jpg",
+      "celular": "capa-celular.jpg",
+      "alt_desktop": "Abertura do site do Higor Rêgo no computador, com o título Devolvo sua liberdade de movimento e a ilustração de uma coluna vertebral",
+      "alt_celular": "Abertura do mesmo site no celular"
+    },
+    "lead": "Um site pensado para quem sente dor entender o seu trabalho e marcar a avaliação pelo WhatsApp.",
+    "objetivo": [
+      "Você já explica muito bem as dores dos seus pacientes nos vídeos do Instagram, e as suas avaliações no Google falam do cuidado no atendimento. Hoje quem procura você encontra esse material em lugares diferentes: no perfil, no Linktree e no Google.",
+      "O site junta tudo num endereço só e organiza o conteúdo pelas perguntas que o paciente faz: onde dói, quem vai me atender, como funciona e como eu marco. Assim quem chega pelo Instagram ou pelo Google entende o seu trabalho e já começa a conversa no WhatsApp dizendo o que sente."
+    ],
+    "secoes": [
+      {
+        "nome": "Abertura com a coluna",
+        "ancora": "topo",
+        "aparece": "O título “Devolvo sua liberdade de movimento. Sem dor.”, a sua especialidade, a região e o botão de agendar. Ao rolar, a coluna se alinha e apresenta as três causas que você investiga: músculo, articulação e nervo.",
+        "motivo": "Coluna é o seu foco principal, então ela virou o elemento visual do site. A animação explica a sua forma de trabalhar antes de qualquer texto longo.",
+        "beneficio": "Em poucos segundos o visitante confirma que você atende o problema dele em Natal e já encontra o caminho para agendar."
+      },
+      {
+        "nome": "Sobre o Higor",
+        "ancora": "sobre",
+        "aparece": "A sua foto atendendo, o foco em coluna e lesões do esporte, o bairro do consultório e a nota no Google, logo depois de uma faixa com os números do seu perfil.",
+        "motivo": "Quem tem dor quer saber quem vai cuidar dela. A foto real no consultório e um texto curto em primeira pessoa aproximam o paciente de você.",
+        "beneficio": "O visitante entende quem você é e qual é a sua especialidade sem precisar abrir o Instagram."
+      },
+      {
+        "nome": "Vídeos curtos",
+        "ancora": "conteudo",
+        "aparece": "Dez vídeos do seu Instagram sobre a causa da dor, joelho, coluna, pé, cotovelo, pisada, articulações e lesão muscular. Eles tocam dentro do próprio site.",
+        "motivo": "Os vídeos já são o seu jeito de explicar. Em vez de escrever tudo de novo, o site reaproveita o que você produz.",
+        "beneficio": "O paciente aprende sobre a dor dele sem sair do site, e conhece o seu jeito de falar antes da primeira consulta."
+      },
+      {
+        "nome": "Para quem é e sinais do corpo",
+        "ancora": "para-quem",
+        "aparece": "Quatro perfis de paciente (quem treina, quem se machucou no esporte, quem sente dor nas costas e quem quer corrigir a postura) e uma faixa com sinais como rigidez, travamento e formigamento.",
+        "motivo": "As pessoas se reconhecem mais rápido numa situação do que num nome técnico.",
+        "beneficio": "O visitante percebe que o caso dele está entre os que você atende e se sente seguro para chamar."
+      },
+      {
+        "nome": "Mapa “Onde dói?”",
+        "ancora": "onde-doi",
+        "aparece": "Um corpo com cinco pontos: coluna e lombar, joelho, músculo, cotovelo e pé. Ao tocar em um ponto, aparece uma explicação curta e o botão “Falar dessa dor”.",
+        "motivo": "É a pergunta que o paciente faz primeiro. Começar por ela deixa o site mais fácil de usar no celular.",
+        "beneficio": "A conversa no WhatsApp já começa com a região da dor, o que ajuda você a responder com mais contexto."
+      },
+      {
+        "nome": "Como funciona",
+        "ancora": "como",
+        "aparece": "Três etapas com fotos reais do atendimento: a conversa e a avaliação, o plano para a causa e o acompanhamento até voltar a treinar.",
+        "motivo": "Quem nunca fez fisioterapia costuma ter dúvida sobre a primeira consulta.",
+        "beneficio": "O paciente chega sabendo o que esperar, e isso tira uma barreira antes de marcar."
+      },
+      {
+        "nome": "Avaliações do Google",
+        "ancora": "avaliacoes",
+        "aparece": "A nota no Google e trechos reais de cinco avaliações, com o nome de quem escreveu e um link para ver todas no Google.",
+        "motivo": "Usei só avaliações públicas e com nome, sem inventar nada. O link para o Google deixa qualquer pessoa conferir.",
+        "beneficio": "O visitante vê, nas palavras de outros pacientes, como é ser atendido por você."
+      },
+      {
+        "nome": "Mito ou verdade",
+        "ancora": "mitos",
+        "aparece": "Seis cartões que viram ao toque, com afirmações sobre esporão, coluna, pisada, artrose, lesão muscular e joelho.",
+        "motivo": "Segue o mesmo tom educativo dos seus vídeos, num formato rápido de interagir.",
+        "beneficio": "O paciente tira dúvidas comuns e entende por que cada caso precisa de avaliação."
+      },
+      {
+        "nome": "Consultório e dúvidas",
+        "ancora": "consultorio",
+        "aparece": "Mapa, endereço no Centro Empresarial Delmiro Gouveia, acessibilidade, horário e o botão “Como chegar”. Logo abaixo, seis perguntas frequentes.",
+        "motivo": "Local, horário e acesso são as perguntas que mais aparecem antes de marcar.",
+        "beneficio": "O paciente resolve essas dúvidas sozinho e chama no WhatsApp já pronto para escolher o horário."
+      },
+      {
+        "nome": "Contato com mensagem pronta",
+        "ancora": "contato",
+        "aparece": "Endereço, horário e WhatsApp, mais um formulário curto: nome, onde dói, desde quando e um campo opcional para contar mais. Ao enviar, a mensagem abre pronta no seu WhatsApp.",
+        "motivo": "Não depende de servidor nem de e-mail: tudo cai na conversa que você já usa.",
+        "beneficio": "Você recebe o contato organizado, com a dor e o tempo de cada caso, e o paciente só precisa tocar em enviar."
+      },
+      {
+        "nome": "Celular e buscadores",
+        "ancora": null,
+        "aparece": "O site se adapta ao celular, com menu compacto e botões grandes. Tem título e descrição pensados para busca e os dados do consultório (endereço, horário e telefone) organizados para os buscadores.",
+        "motivo": "A maior parte das pessoas vai chegar pelo celular, vindo do Instagram ou do Google.",
+        "beneficio": "A leitura fica confortável no celular, e os buscadores entendem melhor quem você é e onde atende."
+      }
+    ],
+    "portfolio_url": "https://mareme.com.br/#projetos",
+    "casos_aprovados": [],
+    "depoimentos_autorizados": [],
+    "faq_extra": [
+      {
+        "p": "A prévia já é o site final?",
+        "r": "A prévia mostra a direção do site com o seu conteúdo real. Depois do aceite, eu faço os ajustes combinados e incluo o que ainda falta, como o número do CREFITO e a sua formação. O site só vai ao ar no seu endereço depois da sua aprovação."
+      },
+      {
+        "p": "Os vídeos e as avaliações são os meus mesmo?",
+        "r": "Sim. Os vídeos são os do seu Instagram, e as avaliações são trechos públicos do Google, com o nome de quem escreveu. Antes de publicar, você confere tudo e confirma que está de acordo com o uso."
+      }
+    ]
+  },
+  "oferta": {
+    "moeda": "BRL",
+    "total_centavos": 39700,
+    "parcelas": [
+      {
+        "marco": "na contratação",
+        "etapa": "aceite",
+        "percentual": 50,
+        "valor_centavos": 19850
+      },
+      {
+        "marco": "na entrega do site",
+        "etapa": "entrega",
+        "percentual": 50,
+        "valor_centavos": 19850
+      }
+    ],
+    "meio_pagamento": "Pix ou cartão",
+    "inclui": [
+      "Desenvolvimento do site",
+      "Configuração e publicação",
+      "Domínio próprio por 1 ano",
+      "Hospedagem gratuita",
+      "4 meses de suporte"
+    ],
+    "fora_escopo": [],
+    "prazo_e_marco_inicial": "O site fica pronto em 1 dia após o aceite.",
+    "validade": null,
+    "revisoes": "15 rodadas de ajuste incluídas.",
+    "dominio": {
+      "condicao": "Domínio próprio incluso",
+      "periodo_incluso": "O primeiro ano já está no valor",
+      "renovacao": "Depois disso, a renovação é anual"
+    },
+    "hospedagem": {
+      "condicao": "Hospedagem gratuita. O seu site é compatível, porque é leve e não usa banco de dados.",
+      "compatibilidade_confirmada": true
+    },
+    "suporte": {
+      "periodo": "4 meses de suporte incluídos",
+      "marco_inicial": "Começa na entrega do site",
+      "cobertura": "Cobre atualização de informações, troca de textos ou imagens e pequenos ajustes"
+    },
+    "manutencao": {
+      "opcional": true,
+      "confirmado": true,
+      "valor_centavos": 9400,
+      "inicio": "depois dos 4 meses de suporte incluídos",
+      "cobertura": "atualização de informações, troca de textos, novos vídeos e outros ajustes de manutenção dentro do escopo combinado"
+    }
+  },
+  "entrega": {
+    "whatsapp_mareme_e164": "5582987797962",
+    "whatsapp_confirmado": true,
+    "mensagem_whatsapp": "Oi, Emerson! Vi a proposta para o Higor Rêgo e quero conversar sobre a contratação.",
+    "acesso": "link",
+    "pdf_habilitado": false,
+    "versao": "versão 1 · 08/12/2026"
+  }
+}
