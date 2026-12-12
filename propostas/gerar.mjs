@@ -136,7 +136,7 @@ const blocoPrevia = `
       <div>
         <p class="kicker">Prévia navegável</p>
         <h2 id="t-previa">Navegue pelo site completo</h2>
-        <p class="body">A prévia funciona no celular e no computador. Toque nos vídeos, nos pontos do mapa “Onde dói?” e nos cartões de mito ou verdade para ver como o paciente vai usar o site.</p>
+        <p class="body">A prévia funciona no celular e no computador. ${esc(p.convite_previa || "")}</p>
         <p class="url"><span class="sr-only">Endereço da prévia: </span>${esc(p.previa_url.replace(/^https:\/\//, ""))}</p>
       </div>
       <a class="btn" href="${esc(previaHref)}" ${ext}>Ver prévia</a>
@@ -193,7 +193,7 @@ const marcoPag = (etapa, rotulo) => {
 };
 const passos = [
   { t: "Você aprova", d: "Você aprova a direção do site e confirma escopo, prazo e pagamento.", etapa: "aceite", rot: "pagamento no aceite" },
-  { t: "Ajustes", d: "Faço os ajustes combinados e incluo os dados que ainda faltam, como o número do CREFITO e a sua formação.", etapa: "ajustes" },
+  { t: "Ajustes", d: `Faço os ajustes combinados e incluo os dados que ainda faltam${p.dados_faltantes ? `, ${p.dados_faltantes}` : ""}.`, etapa: "ajustes" },
   { t: "Testes", d: "Testo o site no celular e no computador: botões do WhatsApp, mapa, vídeos e formulário.", etapa: "testes" },
   { t: "Domínio e hospedagem", d: "Preparo o endereço do site e a hospedagem nas condições combinadas.", etapa: "dominio" },
   { t: "Publicação", d: "Com a sua aprovação final, o site vai ao ar e eu te entrego tudo funcionando.", etapa: "entrega", rot: "pagamento na entrega" },

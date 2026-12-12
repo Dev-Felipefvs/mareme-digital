@@ -129,7 +129,9 @@
         "p": "Os vídeos e as avaliações são os meus mesmo?",
         "r": "Sim. Os vídeos são os do seu Instagram, e as avaliações são trechos públicos do Google, com o nome de quem escreveu. Antes de publicar, você confere tudo e confirma que está de acordo com o uso."
       }
-    ]
+    ],
+    "convite_previa": "Toque nos vídeos, nos pontos do mapa “Onde dói?” e nos cartões de mito ou verdade para ver como o paciente vai usar o site.",
+    "dados_faltantes": "como o número do CREFITO e a sua formação"
   },
   "oferta": {
     "moeda": "BRL",

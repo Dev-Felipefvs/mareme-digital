@@ -1,0 +1,195 @@
+{
+  "cliente": {
+    "empresa": "Kaira Araújo Nutricionista",
+    "nome_contato": "Kaira",
+    "chamada": {
+      "para": "para a Kaira Araújo",
+      "de": "da Kaira Araújo",
+      "nome": "Kaira Araújo"
+    },
+    "slug": "kaira-araujo",
+    "segmento": "Nutrição para emagrecimento, corrida, performance e hipertrofia",
+    "regiao": "Online e presencial",
+    "publico": "Quem quer emagrecer, quem está começando a correr, quem já corre e quer evoluir e quem quer ganhar massa",
+    "servicos_prioritarios": [
+      "Emagrecimento",
+      "Corrida",
+      "Performance",
+      "Hipertrofia"
+    ],
+    "objetivo_comercial": "Ajudar o paciente a entender, de forma prática e organizada, quem é a Kaira Araújo e os serviços que ela presta, e levar até o agendamento da consulta.",
+    "objetivo_confirmado": true,
+    "site_atual_url": null,
+    "instagram_url": "https://www.instagram.com/anutriquecorre_/",
+    "logo_autorizado": null
+  },
+  "projeto": {
+    "previa_url": "https://dev-felipefvs.github.io/site-kaira-araujo-nutricionista/",
+    "previa_publicada": true,
+    "previa_url_local": "http://localhost:5661/",
+    "capa": {
+      "desktop": "capa-desktop.jpg",
+      "celular": "capa-celular.jpg",
+      "alt_desktop": "Abertura do site da Kaira Araújo no computador, com o título Sua corrida começa no prato e a foto dela correndo de braços abertos",
+      "alt_celular": "Abertura do mesmo site no celular"
+    },
+    "lead": "Um site pensado para quem quer comer melhor e treinar bem entender o seu trabalho e marcar a consulta pelo WhatsApp.",
+    "convite_previa": "Toque nos vídeos, nos pontos do quadro “Seu objetivo” e nos cartões de mito ou verdade para ver como o paciente vai usar o site.",
+    "dados_faltantes": "como o número do CRN e a sua formação",
+    "objetivo": [
+      "Você já mostra no Instagram o que muita gente procura numa nutricionista: alguém que corre, cozinha, treina e fala de comida sem proibição. Hoje quem procura você encontra esse material em lugares diferentes: no perfil, no Linktree e no Google.",
+      "O site junta tudo num endereço só e organiza o conteúdo pelas perguntas que o paciente faz: qual é o meu objetivo, quem vai me atender, como funciona e como eu marco. Assim quem chega pelo Instagram entende o seu trabalho e já começa a conversa no WhatsApp dizendo o que quer alcançar."
+    ],
+    "secoes": [
+      {
+        "nome": "Abertura com a corrida",
+        "ancora": "topo",
+        "aparece": "A sua foto correndo, o título “Sua corrida começa no prato.” e o botão de agendar. Ao rolar, vinte e quatro passos saem da bagunça, entram no ritmo e chegam à linha de chegada.",
+        "motivo": "Você é a Nutri que Corre, então a corrida virou o elemento visual do site. A animação mostra a sua ideia de constância antes de qualquer texto longo.",
+        "beneficio": "Em poucos segundos o visitante entende o que faz você ser diferente e já encontra o caminho para agendar."
+      },
+      {
+        "nome": "Vídeos curtos",
+        "ancora": "conteudo",
+        "aparece": "Cinco vídeos do seu Instagram: dicas para começar a correr, marmitas de domingo, a planilha, a corrida no Parque Ibirapuera e o treino de 12 km. Eles tocam dentro do próprio site.",
+        "motivo": "Os vídeos já mostram a sua rotina de verdade. O site reaproveita o que você produz, em vez de escrever tudo de novo.",
+        "beneficio": "O paciente conhece o seu jeito de falar antes da primeira consulta."
+      },
+      {
+        "nome": "Sobre a Kaira",
+        "ancora": "sobre",
+        "aparece": "A sua foto no consultório, um texto curto em primeira pessoa, os seus focos de atendimento e, antes disso, uma faixa com números reais do seu perfil.",
+        "motivo": "Quem vai abrir a rotina para uma nutricionista quer saber com quem está falando. Foto real e texto simples aproximam.",
+        "beneficio": "O visitante entende quem você é sem precisar abrir o Instagram."
+      },
+      {
+        "nome": "Para quem é",
+        "ancora": "para-quem",
+        "aparece": "Quatro perfis: quem quer emagrecer, quem está começando a correr, quem já corre e quer evoluir e quem quer ganhar massa. Depois, uma faixa com frases comuns do dia a dia, como “não gosto de ovo”.",
+        "motivo": "As pessoas se reconhecem mais rápido numa situação do que num nome técnico.",
+        "beneficio": "O visitante percebe que o caso dele está entre os que você atende e se sente à vontade para chamar."
+      },
+      {
+        "nome": "Seu objetivo",
+        "ancora": "objetivo",
+        "aparece": "Um quadro interativo com cinco pontos: emagrecimento, performance, hipertrofia, rotina e corrida. Ao tocar em um deles, aparece uma explicação curta e o botão “Falar do objetivo”.",
+        "motivo": "É a primeira coisa que você precisa saber do paciente. Começar por ela deixa o site mais fácil de usar no celular.",
+        "beneficio": "A conversa no WhatsApp já começa com o objetivo da pessoa."
+      },
+      {
+        "nome": "Como funciona",
+        "ancora": "como",
+        "aparece": "Três etapas com imagens suas: a conversa sobre a rotina, o plano que cabe no dia e os ajustes no caminho.",
+        "motivo": "Quem nunca passou por uma nutricionista costuma ter medo de receber uma lista de proibições.",
+        "beneficio": "O paciente chega sabendo o que esperar, e isso tira uma barreira antes de marcar."
+      },
+      {
+        "nome": "Seu jeito de trabalhar",
+        "ancora": "jeito",
+        "aparece": "Três frases que você publicou no Instagram, em destaque. O espaço está pronto para receber depoimentos de pacientes quando você enviar e autorizar.",
+        "motivo": "Não encontrei avaliações suas no Google, e eu não invento depoimento. As suas próprias palavras já explicam bem como você atende.",
+        "beneficio": "O visitante entende a sua forma de pensar, com um conteúdo que é seu de verdade."
+      },
+      {
+        "nome": "Mito ou verdade",
+        "ancora": "mitos",
+        "aparece": "Seis cartões que viram ao toque, sobre manga, ovo, corte de alimentos, começo na corrida, musculação e tênis com placa.",
+        "motivo": "São assuntos que você já explica nas postagens, num formato rápido de interagir.",
+        "beneficio": "O paciente tira dúvidas comuns e chega à consulta com menos medo de comer."
+      },
+      {
+        "nome": "Atendimento e dúvidas",
+        "ancora": "consultorio",
+        "aparece": "As opções online e presencial, um mapa, o botão “Como chegar” e seis perguntas frequentes.",
+        "motivo": "Saber onde e como é o atendimento é o que mais trava antes de marcar.",
+        "beneficio": "O paciente resolve essas dúvidas sozinho e chama no WhatsApp pronto para escolher o horário."
+      },
+      {
+        "nome": "Contato com mensagem pronta",
+        "ancora": "contato",
+        "aparece": "Um formulário curto: nome, objetivo, online ou presencial e um campo opcional para contar mais. Ao enviar, a mensagem abre pronta no seu WhatsApp.",
+        "motivo": "Não depende de servidor nem de e-mail: tudo cai na conversa que você já usa.",
+        "beneficio": "Você recebe o contato organizado, e o paciente só precisa tocar em enviar."
+      },
+      {
+        "nome": "Celular e buscadores",
+        "ancora": null,
+        "aparece": "O site se adapta ao celular, com menu compacto e botões grandes. Tem título e descrição pensados para busca e os seus dados organizados para os buscadores.",
+        "motivo": "Quem vem do Instagram quase sempre chega pelo celular.",
+        "beneficio": "A leitura fica confortável na tela pequena, e os buscadores entendem melhor quem você é e o que você faz."
+      }
+    ],
+    "portfolio_url": "https://mareme.com.br/#projetos",
+    "casos_aprovados": [],
+    "depoimentos_autorizados": [],
+    "faq_extra": [
+      {
+        "p": "A prévia já é o site final?",
+        "r": "A prévia mostra a direção do site com o seu conteúdo real. Depois do aceite, eu faço os ajustes combinados e incluo o que ainda falta, como o número do CRN e a sua formação. O site só vai ao ar no seu endereço depois da sua aprovação."
+      },
+      {
+        "p": "As fotos e os vídeos são os meus mesmo?",
+        "r": "Sim. São do seu Instagram e do seu perfil no Google. Deixei de fora tudo o que mostra crianças. Antes de publicar, você confere cada imagem e confirma que está de acordo com o uso."
+      }
+    ]
+  },
+  "oferta": {
+    "moeda": "BRL",
+    "total_centavos": 39700,
+    "parcelas": [
+      {
+        "marco": "na contratação",
+        "etapa": "aceite",
+        "percentual": 50,
+        "valor_centavos": 19850
+      },
+      {
+        "marco": "na entrega do site",
+        "etapa": "entrega",
+        "percentual": 50,
+        "valor_centavos": 19850
+      }
+    ],
+    "meio_pagamento": "Pix ou cartão",
+    "inclui": [
+      "Desenvolvimento do site",
+      "Configuração e publicação",
+      "Domínio próprio por 1 ano",
+      "Hospedagem gratuita",
+      "4 meses de suporte"
+    ],
+    "fora_escopo": [],
+    "prazo_e_marco_inicial": "O site fica pronto em 1 dia após o aceite.",
+    "validade": null,
+    "revisoes": "15 rodadas de ajuste incluídas.",
+    "dominio": {
+      "condicao": "Domínio próprio incluso",
+      "periodo_incluso": "O primeiro ano já está no valor",
+      "renovacao": "Depois disso, a renovação é anual"
+    },
+    "hospedagem": {
+      "condicao": "Hospedagem gratuita. O seu site é compatível, porque é leve e não usa banco de dados.",
+      "compatibilidade_confirmada": true
+    },
+    "suporte": {
+      "periodo": "4 meses de suporte incluídos",
+      "marco_inicial": "Começa na entrega do site",
+      "cobertura": "Cobre atualização de informações, troca de textos ou imagens e pequenos ajustes"
+    },
+    "manutencao": {
+      "opcional": true,
+      "confirmado": true,
+      "valor_centavos": 9400,
+      "inicio": "depois dos 4 meses de suporte incluídos",
+      "cobertura": "atualização de informações, troca de textos, novos vídeos e outros ajustes de manutenção dentro do escopo combinado"
+    }
+  },
+  "entrega": {
+    "whatsapp_mareme_e164": "5582987797962",
+    "whatsapp_confirmado": true,
+    "mensagem_whatsapp": "Oi, Emerson! Vi a proposta para a Kaira Araújo e quero conversar sobre a contratação.",
+    "acesso": "link",
+    "pdf_habilitado": false,
+    "versao": "versão 1 · 11/12/2026"
+  }
+}
